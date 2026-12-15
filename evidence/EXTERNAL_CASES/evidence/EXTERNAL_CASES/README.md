@@ -1,3 +1,19 @@
+[Uploading v.pdf…]()
+<img width="919" height="659" alt="paying-for-cursor-is-starting-to-feel-like-a-scam-v0-p192g4g6n9bf1" src="https://github.com/user-attachments/assets/714a45be-a6bc-4c3b-906f-68392623511c" />
+<img width="3142" height="1102" alt="overcharged-by-350-over-a-billing-system-error-v0-gqm2ptvz7xmg1" src="https://github.com/user-attachments/assets/03927369-0407-4bde-818b-0a533723a802" />
+<img width="706" height="829" alt="is-anyone-else-getting-overcharged-on-i-got-hit-with-30-in-v0-erh4qj4ephre1" src="https://github.com/user-attachments/assets/cd256f70-9b0d-4f1c-841a-417d6bbf9582" />
+<img width="664" height="843" alt="is-anyone-else-getting-overcharged-on-i-got-hit-with-30-in-v0-6kgausyhphre1" src="https://github.com/user-attachments/assets/6c574823-4a53-416f-93de-fb29b156490e" />
+<img width="325" height="155" alt="images" src="https://github.com/user-attachments/assets/29814bfd-54a3-4bbe-a551-766c5c5352ab" />
+<img width="1364" height="497" alt="hoy4cmesh8yh1" src="https://github.com/user-attachments/assets/66f6c57d-2286-4521-937e-b596ff2b3686" />
+<img width="1240" height="576" alt="cursor-support-hasnt-replied-for-months-over-a-serious-v0-63k5d8wa123i1" src="https://github.com/user-attachments/assets/111d6aac-9003-43bf-afc1-75e85382258c" />
+<img width="1170" height="1617" alt="cursor-subscription-payment-keeps-getting-declined-after-v0-4dhubut70h8g1" src="https://github.com/user-attachments/assets/54ccdc0f-a589-4e05-a1d3-0d454cc3697d" />
+<img width="1080" height="321" alt="cursor-blocked-my-account-and-stole-my-money-with-zero-v0-q3b7s3pnv2sh1" src="https://github.com/user-attachments/assets/53a5ed2d-2e46-45ca-9aec-2f4a18bd810a" />
+<img width="1119" height="789" alt="beware-of-cursors-on-demand-billing-trap-my-20-pro-plan-v0-xi8ctqcr578h1" src="https://github.com/user-attachments/assets/d551464b-e8b3-40c4-b6a0-b6f225472a11" />
+<img width="1119" height="791" alt="beware-of-cursors-on-demand-billing-trap-my-20-pro-plan-v0-b8u6frcr578h1" src="https://github.com/user-attachments/assets/0e29c985-a440-4df7-b110-577624143461" />
+<img width="1080" height="763" alt="beware-of-cursors-on-demand-billing-trap-my-20-pro-plan-v0-b8u6frcr578h1 (1)" src="https://github.com/user-attachments/assets/97d33c6c-51e8-4cbc-b2f9-2d767582f852" />
+<img width="1119" height="791" alt="beware-of-cursors-on-demand-billing-trap-my-20-pro-plan-v0-34yiqpcr578h1" src="https://github.com/user-attachments/assets/5f83f7fa-a2e7-4186-b593-7d33bffc0364" />
+<img width="1119" height="789" alt="beware-of-cursors-on-demand-billing-trap-my-20-pro-plan-v0-9mkbkrcr578h1" src="https://github.com/user-attachments/assets/229c4483-179c-417e-a8bb-099a59c566be" />
+<img width="1119" height="792" alt="beware-of-cursors-on-demand-billing-trap-my-20-pro-plan-v0-8n3fvpcr578h1" src="https://github.com/user-attachments/assets/e1abe409-07bd-4573-996e-5abaefc5c439" />
 # Corroborating External Incidents & Affected User Cases (`EXTERNAL_CASES`)
 
 > **Audit Purpose:** Demonstrate Systemic Pattern of Security, Billing & Governance Failures Across Independent Users and Enterprises  
