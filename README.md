@@ -1,6 +1,5 @@
 <meta name="google-site-verification" content="y2bj3d8QvDAvaGCKb-q4MpP1ZkFpxPvTPYIBoENuHFM" />
-# Enterprise Risk, Cybersecurity & Billing Governance Audit: Cursor / Grok Build (Anysphere / SpaceXSI)
-
+Cybersecurity & Billing Governance Audit: Cursor / Grok Build (Anysphere / SpaceXSI)
 > **Audit Classification:** Independent Enterprise Risk, GRC & Procurement Assessment  
 > **Target Entity:** Cursor / Grok Build (Anysphere Inc. / SpaceXSI)  
 > **Audit Period:** October 2026 – Present (Post-Acquisition & Rebrand Cycle)  
