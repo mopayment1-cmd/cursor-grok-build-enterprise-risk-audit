@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/sitemap.xml
