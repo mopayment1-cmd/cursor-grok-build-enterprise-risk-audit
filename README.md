@@ -1,4 +1,9 @@
 <meta name="google-site-verification" content="y2bj3d8QvDAvaGCKb-q4MpP1ZkFpxPvTPYIBoENuHFM" />
+![Global Coalition](https://shields.io)
+![Audit Status](https://shields.io)
+![Compliance Standard](https://shields.io)
+![Regulatory Escalation](https://shields.io)
+
 Cybersecurity & Billing Governance Audit: Cursor / Grok Build (Anysphere / SpaceXSI)
 > **Audit Classification:** Independent Enterprise Risk, GRC & Procurement Assessment  
 > **Target Entity:** Cursor / Grok Build (Anysphere Inc. / SpaceXSI)  
