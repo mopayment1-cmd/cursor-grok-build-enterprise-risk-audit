@@ -1,0 +1,69 @@
+name: "🚨 Submit Verified Incident / Victim Report"
+description: "Log an unauthorized billing, sub-second token drain, data leak, or account lockout case to the Global Audit Registry."
+title: "[CASE REPORT] "
+labels: ["verified-incident", "global-coalition"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to the **Global Enterprise Risk & Consumer Protection Audit (370+ Affected Users)**.
+        ⚠️ **MANDATORY PRIVACY RULE:** Redact all credit card numbers, home addresses, phone numbers, and API keys before submitting.
+
+  - type: dropdown
+    id: tier
+    attributes:
+      label: "1. Subscription Tier"
+      options:
+        - "Cursor Pro ($20 legacy)"
+        - "The X Subscription / Grok Build Premium ($30)"
+        - "Grok Build Pro+ ($60 / $100)"
+        - "Cursor / Grok Build Ultra ($200)"
+        - "Teams / Enterprise Seat ($30 / $100 / $200)"
+        - "Free / Hobby Tier"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "2. Primary Incident Category"
+      options:
+        - "Unauthorized Billing / Ghost Charges / Double Billing"
+        - "Sub-Second Token Drain / Velocity Control Failure"
+        - "Account Breach / Session Hijack"
+        - "Forced Upgrade Post-Cancellation / Locked Spend Limit Override"
+        - "Account Unification Lockout / X Suspension IDE Purge"
+        - "Data Privacy / Code Leak / Forced Training Reset"
+        - "29-Day Automated Support Deadlock / Refund Denial"
+    validations:
+      required: true
+
+  - type: input
+    id: amount
+    attributes:
+      label: "3. Disputed Financial Amount (USD) or Asset Impact"
+      placeholder: "e.g., $278.25 unauthorized charges / $2,900 API attempt / Deleted project"
+    validations:
+      required: true
+
+  - type: input
+    id: references
+    attributes:
+      label: "4. Ticket IDs or Regulatory Filing Numbers (Optional)"
+      placeholder: "e.g., Support Ticket #T-138194, Stripe Dispute, FTC, CFPB, BBB"
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: "5. Chronological Summary of Events (UTC Dates)"
+      description: "Provide a brief, factual timeline of what occurred."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: pii_confirm
+    attributes:
+      label: "6. Privacy & Verification Confirmation"
+      options:
+        - label: "I confirm all personal identifiers (PII), card digits, and private keys have been redacted from my text and attached screenshots."
+          required: true
