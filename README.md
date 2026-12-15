@@ -33,6 +33,7 @@
   "keywords": "Cursor pricing, Grok Build pricing, The X Subscription, Cursor AI review, Is Cursor safe, Zero Data Retention, SOC 2 Type II, Cursor Ultra plan, Grok Build security breach, on-demand billing"
 }
 </script>
+# STOP BEFORE YOU BUY Grok Build (formerly Cursor by xAI / SpaceX): Enterprise Risk Alert, Security Breach & Billing Warning from 370+ Affected Users
 
 
 > **Audit Classification:** Independent Enterprise Risk, GRC & Consumer Protection Assessment  
