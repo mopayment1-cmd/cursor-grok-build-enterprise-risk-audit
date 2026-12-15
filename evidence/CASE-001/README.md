@@ -1,3 +1,41 @@
+[شكوى المدعى العام.pdf](https://github.com/user-attachments/files/36402949/default.pdf)
+[رسالة عدم تحديد الاشتراك.pdf](https://github.com/user-attachments/files/36402948/default.pdf)
+[usage11111-events-2026-11-14.pdf](https://github.com/user-attachments/files/36402947/usage11111-events-2026-11-14.pdf)
+[usage222-events-2026-11-17.pdf](https://github.com/user-attachments/files/36402946/usage222-events-2026-11-17.pdf)
+<img width="1920" height="1080" alt="Screenshot (1873)" src="https://github.com/user-attachments/assets/631e1de1-939a-4641-927b-144d3b27ab52" />
+<img width="1920" height="1080" alt="Screenshot (1870)" src="https://github.com/user-attachments/assets/9824f45a-6df4-444e-8469-7f2260e82f5e" />
+[manifest (1).pdf](https://github.com/user-attachments/files/36402942/manifest.1.pdf)
+<img width="1920" height="1080" alt="HAHAH" src="https://github.com/user-attachments/assets/8ed22147-e1ea-4731-a197-a017c0f87624" />
+[ftc.pdf](https://github.com/user-attachments/files/36402940/ftc.pdf)
+[FTC.docx](https://github.com/user-attachments/files/36402939/FTC.docx)
+[DFPI-801.pdf](https://github.com/user-attachments/files/36402938/DFPI-801.pdf)
+[consumerfinance.pdf](https://github.com/user-attachments/files/36402937/consumerfinance.pdf)
+[complaint.ic3.pdf](https://github.com/user-attachments/files/36402926/complaint.ic3.pdf)
+[bbb.org.pdf](https://github.com/user-attachments/files/36402922/bbb.org.pdf)
+[bbb شكوى.org.pdf](https://github.com/user-attachments/files/36402921/bbb.org.pdf)
+[.sec.gov.pdf](https://github.com/user-attachments/files/36402920/default.sec.gov.pdf)
+[usage-events-2026-11-17.csv](https://github.com/user-attachments/files/36402897/usage-events-2026-11-17.csv)
+[usage-events-2026-11-14.csv](https://github.com/user-attachments/files/36402896/usage-events-2026-11-14.csv)
+<img width="1920" height="1080" alt="Screenshot (1874)" src="https://github.com/user-attachments/assets/fdccdf49-33b5-4931-b576-293a797c77de" />
+<img width="1920" height="1080" alt="Screenshot (1872)" src="https://github.com/user-attachments/assets/18ff7f32-3719-42eb-84ba-b61a2869edfa" />
+<img width="1920" height="1080" alt="Screenshot (1871)" src="https://github.com/user-attachments/assets/b23d6ffd-d86a-4210-adbb-25ca52a7b4cf" />
+<img width="1920" height="1080" alt="Screenshot (1868)" src="https://github.com/user-attachments/assets/93596d16-cf3b-4cc9-9fac-8f2edb4ba0ad" />
+<img width="1920" height="1080" alt="Screenshot (1867)" src="https://github.com/user-attachments/assets/62bd959d-89f4-448d-a1a7-b5bceccc0f07" />
+<img width="1920" height="1080" alt="Screenshot (1852)" src="https://github.com/user-attachments/assets/4b23550d-47e6-4851-8386-8ef74c51d868" />
+[manifest (1).csv](https://github.com/user-attachments/files/36402893/manifest.1.csv)
+[ilovepdf_merged.pdf](https://github.com/user-attachments/files/36402892/ilovepdf_merged.pdf)
+<img width="720" height="1280" alt="token (1)" src="https://github.com/user-attachments/assets/34eda6d5-8382-4c48-b385-6d462b6d4fa4" />
+<img width="1920" height="884" alt="strip refund" src="https://github.com/user-attachments/assets/a0419ab5-51b5-4828-acdd-2ccb1ee19d4a" />
+<img width="1920" height="1080" alt="Screenshot (1853)" src="https://github.com/user-attachments/assets/87b1df91-9990-491e-a9d4-41d547fa2df5" />
+<img width="1920" height="1080" alt="hiden" src="https://github.com/user-attachments/assets/523bbaef-084f-4a9c-b0ca-f8b76f556edd" />
+<img width="1895" height="1000" alt="cursor replay 23-11" src="https://github.com/user-attachments/assets/8d4224b5-3aba-46c4-ac6f-7d5b0b973cce" />
+<img width="1920" height="1080" alt="CSV7" src="https://github.com/user-attachments/assets/93410f1b-fc60-4244-8678-101379736a22" />
+<img width="1920" height="1080" alt="CSV6 (2)" src="https://github.com/user-attachments/assets/307ed1c4-5c55-45c0-9452-c43172be6fd5" />
+<img width="1920" height="1080" alt="CSV6 (1)" src="https://github.com/user-attachments/assets/d1752c1e-bcb6-403f-a216-8f11a0409ca2" />
+<img width="1920" height="1080" alt="CSV4 (2)" src="https://github.com/user-attachments/assets/7e9b4c9c-908d-444e-b644-02496c485040" />
+<img width="1920" height="1080" alt="CSV4 (1)" src="https://github.com/user-attachments/assets/20d30146-3a44-4cac-9e0d-2a9c2c0557f5" />
+<img width="1920" height="1080" alt="CSV2 (2)" src="https://github.com/user-attachments/assets/cf7fb179-f111-4ab2-9b32-c4f5cce3cb57" />
+<img width="1920" height="1080" alt="CSV2 (1)" src="https://github.com/user-attachments/assets/fa98a3f3-86fc-4c45-a5e3-b54f7477282f" />
 # Forensic Evidence Dossier: `CASE-001` (Master Chronology & Artifact Analysis)
 
 > **Case Classification:** Critical Account Compromise, Sub-Second Server Loop Exploitation & Billing Governance Breakdown  
