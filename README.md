@@ -1,11 +1,39 @@
 <meta name="google-site-verification" content="y2bj3d8QvDAvaGCKb-q4MpP1ZkFpxPvTPYIBoENuHFM" />
 
-# Cursor & Grok Build: Global Risk Audit, Unauthorized Billing, Ghost Charges & Security Breach Tracker
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "STOP BEFORE YOU BUY Grok Build (formerly Cursor by xAI / SpaceX): Enterprise Risk Alert, Security Breach & Billing Warning from 370+ Affected Users",
+  "alternativeHeadline": "Cursor / Grok Build Enterprise Risk, Cybersecurity & Billing Governance Audit",
+  "description": "Independent forensic audit and risk assessment consolidating 34 verified failure patterns from 370+ affected developers, founders, and enterprise teams regarding Cursor / Grok Build (Anysphere / SpaceXSI).",
+  "datePublished": "2026-10-25",
+  "dateModified": "2026-12-16",
+  "author": {
+    "@type": "Organization",
+    "name": "Global Enterprise Risk & Consumer Protection Audit Coalition",
+    "url": "https://github.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Global Enterprise Risk & Consumer Protection Audit Coalition"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://github.io"
+  },
+  "about": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Grok Build (formerly Cursor)",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux"
+    }
+  ],
+  "keywords": "Cursor pricing, Grok Build pricing, The X Subscription, Cursor AI review, Is Cursor safe, Zero Data Retention, SOC 2 Type II, Cursor Ultra plan, Grok Build security breach, on-demand billing"
+}
+</script>
 
-![Global Coalition](https://shields.io)
-![Audit Status](https://shields.io)
-![Compliance Standard](https://shields.io)
-![Regulatory Escalation](https://shields.io)
 
 > **Audit Classification:** Independent Enterprise Risk, GRC & Consumer Protection Assessment  
 > **Target Entity:** Cursor / Grok Build (Anysphere Inc. / SpaceXSI — The X Subscription)  
