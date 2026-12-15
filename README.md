@@ -1,24 +1,26 @@
 <meta name="google-site-verification" content="y2bj3d8QvDAvaGCKb-q4MpP1ZkFpxPvTPYIBoENuHFM" />
+
+# Cursor & Grok Build: Global Risk Audit, Unauthorized Billing, Ghost Charges & Security Breach Tracker
+
 ![Global Coalition](https://shields.io)
 ![Audit Status](https://shields.io)
 ![Compliance Standard](https://shields.io)
 ![Regulatory Escalation](https://shields.io)
 
-Cybersecurity & Billing Governance Audit: Cursor / Grok Build (Anysphere / SpaceXSI)
-> **Audit Classification:** Independent Enterprise Risk, GRC & Procurement Assessment  
-> **Target Entity:** Cursor / Grok Build (Anysphere Inc. / SpaceXSI)  
+> **Audit Classification:** Independent Enterprise Risk, GRC & Consumer Protection Assessment  
+> **Target Entity:** Cursor / Grok Build (Anysphere Inc. / SpaceXSI — The X Subscription)  
 > **Audit Period:** October 2026 – Present (Post-Acquisition & Rebrand Cycle)  
 > **Primary Audience:** Multinational Enterprise Procurement, CISOs, GRC Committees, Legal Counsel & Regulatory Watchdogs
 
 ---
 
-## 1. Executive Summary & Scope of Assessment
-This repository constitutes a formal, evidence-backed technical, financial, and operational risk assessment of **Cursor** (rebranded as **Grok Build** on November 30, 2026, following acquisition by SpaceX/SpaceXSI and mandatory integration into **The X Subscription** ecosystem).
+## 1. Executive Summary: Cursor & Grok Build Billing, Security & Data Leak Findings
+This global audit repository consolidates verified forensic evidence from **370+ affected developers, founders, and enterprise teams** regarding **Cursor** (rebranded as **Grok Build** on November 30, 2026, following SpaceX/SpaceXSI acquisition and mandatory integration into **The X Subscription** ecosystem).
 
-Evaluated against international enterprise governance benchmarks (**SOC 2 Type II**, **ISO/IEC 27001**, **ISO/IEC 42001**, and **Zero Data Retention** standards), this audit documents systemic control failures across three mission-critical pillars:
+Evaluated against international enterprise governance benchmarks (**SOC 2 Type II**, **ISO/IEC 27001**, **ISO/IEC 42001**, and **Zero Data Retention** standards), this investigation documents systemic control failures across three mission-critical pillars:
 
 1. **Data Security & Intellectual Property Governance:** Unencrypted public DNS exposure of 35,000+ live projects (`.grok.me`), covert full-repository cloud uploads (`gcs.rs`) with remote server-side reactivation capability, and non-consensual privacy setting resets enabling model training on proprietary code.
-2. **Financial Controls & Billing Integrity:** Sub-second anomalous token drains bypassing velocity limits, unauthorized auto-upgrades to the **$200/month Ultra tier**, duplicate billing post-unification, and automated AI-driven refund denials.
+2. **Financial Controls & Billing Integrity:** Sub-second anomalous token drains bypassing velocity limits (91.75M tokens in 1 second), unauthorized auto-upgrades to the **$200/month Ultra tier**, duplicate billing post-unification, ghost charges, and automated AI-driven refund denials.
 3. **Operational Continuity & Vendor Lock-in:** Irreversible account unification binding mission-critical IDE access to social media account standing (`X`), hard deletion of local files without revert mechanisms, and forced routing to high-burn models.
 
 ---
@@ -38,10 +40,10 @@ Evaluated against international enterprise governance benchmarks (**SOC 2 Type I
 * **Incident Classification:** Critical Account Compromise, Velocity Control Failure & Uncontrolled Financial Drain
 * **Status:** Unresolved / Escalated to Regulatory Watchdogs (Ongoing since October 25, 2026)
 * **Forensic Timeline & Impact Analysis:**
-  * **Unauthorized Session Persistence & Sub-Second Drain:** Following an unauthorized desktop session breach, the compromised account experienced an extreme, anomalous consumption spike executed within a **single second**, demonstrating a complete absence of real-time velocity limits, rate-limiting, or anomaly-detection circuit breakers.
-  * **Non-Consensual Subscription Escalation:** Despite explicit prior cancellation of automatic renewal, the billing engine executed an unauthorized renewal and tier escalation to the **$200/month Ultra plan**, followed by repeated automated charge attempts for post-breach consumption.
+  * **Unauthorized Session Persistence & Sub-Second Drain:** Following an unauthorized desktop session breach, the compromised account experienced an extreme, anomalous consumption spike executed within a **single second** (`91,751,986` tokens / `$41.56` in 1 second), demonstrating a complete absence of real-time velocity limits, rate-limiting, or anomaly-detection circuit breakers.
+  * **Non-Consensual Subscription Escalation:** Despite explicit prior cancellation of automatic renewal, the billing engine executed an unauthorized renewal and tier escalation to the **$200/month Ultra plan**, followed by repeated automated charge attempts (`$80.34`) for post-breach consumption.
   * **Catastrophic Intellectual Property & Capital Loss:** To contain ongoing exposure of proprietary source code caused by the persistent breach, the affected founder was forced to permanently purge a production-ready software platform (*BlackDark*), incurring direct development and operational losses exceeding **$108,000** (including over **$27,000** in direct platform expenditure).
-  * **Institutional Support Deadlock:** Every formal dispute and security escalation submitted since October 25 was met exclusively with rigid, automated boilerplate replies, providing **zero human accountability** or forensic access logs. Formal regulatory filings have been lodged with the **California Attorney General** and the **BBB Scam Tracker**.
+  * **Institutional Support Deadlock & Vendor Admissions:** Every formal dispute and security escalation submitted since October 25 was met exclusively with rigid, automated boilerplate replies (`Sam`) until payment processor **Stripe** issued courtesy refunds (Nov 19) and **Cursor Trust & Safety (`Nathan`)** formally admitted *"suspicious activity"* on the account (Nov 23) while deflecting `$218.01` of remaining breach charges. Formal regulatory filings have been lodged with the **U.S. SEC**, **FBI IC3**, **FTC**, **CFPB**, **California Attorney General**, and the **BBB Scam Tracker**.
 
 ---
 
@@ -56,6 +58,9 @@ Multinational procurement teams evaluating **Grok Build (formerly Cursor)** must
 * [`README.md`](./README.md) — Executive Risk Brief, Quantitative GRC Scorecard, and Forensic Case Study (`CASE-001`).
 * [`EVIDENCE_REGISTRY.md`](./EVIDENCE_REGISTRY.md) — Master catalog of 16 verified external security disclosures, investigative journalism reports, official bug reports, and documented user incidents across X, Reddit, G2, and Trustpilot.
 * [`VERIFICATION_METHODOLOGY.md`](./VERIFICATION_METHODOLOGY.md) — Forensic digital preservation standards, PII sanitization rules, and `SHA-256` cryptographic integrity protocols.
+* [`CONTRIBUTING.md`](./CONTRIBUTING.md) — Global coalition evidence submission guidelines for the 370+ affected users and security researchers.
+* [`evidence/CASE-001/README.md`](./evidence/CASE-001/README.md) — Master forensic chronology, raw CSV server telemetry, official invoices, and federal regulatory receipts.
+* [`evidence/EXTERNAL_CASES/README.md`](./evidence/EXTERNAL_CASES/README.md) — Corroborating external user cases and security advisories (`EXT-001` – `EXT-010`).
 
 ---
 
@@ -65,8 +70,3 @@ Before approving, deploying, or renewing **Cursor / Grok Build** licenses, Enter
 2. **Pre-Execution Hard Spend Caps:** Server-enforced `$0` overage limits and sub-second anomaly circuit breakers prior to token execution.
 3. **Decoupled Enterprise Identity:** Standalone SAML 2.0 SSO and SCIM provisioning completely isolated from consumer social media (`X`) accounts.
 4. **Binding Human Escalation SLA:** Contractual guarantee of direct human security and billing incident response within 24 hours.
-
----
-
-## 7. Evidentiary & Methodological Disclaimer
-All findings in this repository are compiled strictly from verifiable third-party security advisories, published investigative reporting, official developer forum bug trackers, public user disclosures, and documented primary billing/session records. All primary artifacts undergo PII redaction and cryptographic hashing (`SHA-256`) prior to publication to maintain evidentiary integrity.
