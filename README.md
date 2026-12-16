@@ -66,3 +66,4 @@ Before approving, deploying, or renewing **Cursor / Grok Build** licenses, Enter
 2. **Pre-Execution Hard Spend Caps:** Server-enforced `$0` overage limits and sub-second anomaly circuit breakers prior to token execution.
 3. **Decoupled Enterprise Identity:** Standalone SAML 2.0 SSO and SCIM provisioning completely isolated from consumer social media (`X`) accounts.
 4. **Binding Human Escalation SLA:** Contractual guarantee of direct human security and billing incident response within 24 hours.
+https://x.com/blackdarkdz
