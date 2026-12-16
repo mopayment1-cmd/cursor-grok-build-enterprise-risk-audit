@@ -1,18 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://sitemaps.org">
   <url>
-   <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>1.0</priority>
+    <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/EVIDENCE_REGISTRY.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-   <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/VERIFICATION_METHODOLOGY.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
+    <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/VERIFICATION_METHODOLOGY.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/CONTRIBUTING.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/evidence/CASE-001/</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://mopayment1-cmd.github.io/cursor-grok-build-enterprise-risk-audit/evidence/EXTERNAL_CASES/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
+
